@@ -4,7 +4,7 @@
 
 <a href="https://www.linkedin.com/in/swagata-bhowmik/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://www.instagram.com/swagata_28/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-<a href="[https://www.youtube.com/@swagatabhowmik9791](https://www.youtube.com/@SwagataPOV)"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
+<a href="https://www.youtube.com/@SwagataPOV"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
 <a href="https://swagata-bhowmik.github.io"><img src="https://img.shields.io/badge/Portfolio-6A11CB?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 
 </div>
